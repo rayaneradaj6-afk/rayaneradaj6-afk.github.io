@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Rayane University</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="home">
+  <nav>
+    <a class="logo" href="#home">&#127891; Al Rayane</a>
+    <button class="burger" aria-label="Open menu">&#9776;</button>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="title">
+    <h1>Al Rayane University</h1>
+    <p>Learn, create and build your future with us. Explore our programmes in technology, business and languages.</p>
+    <a class="btn" href="#about">Visit Us to Know More</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Al Rayane University is a place to learn through practice, teamwork and real projects.</p>
+</section>
+
+<section id="courses">
+  <h2>Our Courses</h2>
+  <div class="grid">
+    <article><h3>Computer Science</h3><p>Programming, web development and databases.</p></article>
+    <article><h3>Business Management</h3><p>Marketing, finance and entrepreneurship.</p></article>
+    <article><h3>Languages</h3><p>English, French and Arabic communication.</p></article>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Blog</h2>
+  <div class="grid">
+    <article><h3>Study tips</h3><p>Plan your week and revise a little every day.</p></article>
+    <article><h3>Your first website</h3><p>Start with HTML, then add CSS and JavaScript.</p></article>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:rayaneradaj6@gmail.com">rayaneradaj6@gmail.com</a></p>
+  <p>&copy; 2026 Al Rayane University &middot; Student web project</p>
+</footer>
+
+<script>
+  const menu = document.querySelector('nav ul');
+  document.querySelector('.burger').onclick = () => menu.classList.toggle('open');
+  menu.onclick = () => menu.classList.remove('open');
+</script>
+</body>
+</html>
